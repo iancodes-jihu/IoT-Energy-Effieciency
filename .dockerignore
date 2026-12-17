@@ -1,0 +1,16 @@
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+.venv
+*.ipynb_checkpoints
+.git
+.gitignore
+*.md
+!README.md
+.vscode
+*.log
+.DS_Store

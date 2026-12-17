@@ -1,0 +1,8 @@
+# Tema gelap Midnight Emerald untuk presentasi.
+[theme]
+base = "dark"
+primaryColor = "#10B981"
+backgroundColor = "#0B1120"
+secondaryBackgroundColor = "#1E293B"
+textColor = "#F8FAFC"
+font = "sans serif"

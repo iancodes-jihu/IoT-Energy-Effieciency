@@ -1,0 +1,33 @@
+# Python
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb.backup
+
+# Data files
+temp_files/*.csv
+!temp_files/weather_energy.csv
+*.csv
+!dataset/**/*.csv
+# Large files that exceed GitHub's 100MB limit
+dataset/daily_dataset/.csv
+energy.csv
+
+# Artefak model hasil pelatihan lokal
+*.pkl
+*.keras
+*.h5
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
